@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>王雨彤 · WANG Yutong — 作品集 Portfolio</title>
+  <meta name="description" content="王雨彤，香港大学金融硕士、浙江大学金融本科。行研 × 投行 × 金融科技，用 Python / SQL / Stata 把数据变成可执行结论。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0e1a'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%2338bdf8' text-anchor='middle'%3EWY%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 背景装饰 -->
+  <div class="bg-fx" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+  </div>
+
+  <!-- 导航 -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top">
+      <span class="nav__mono">WY</span>
+      <span class="nav__name" data-i18n="nav.name">王雨彤</span>
+    </a>
+    <nav class="nav__links" aria-label="主导航">
+      <a href="#about" data-i18n="nav.about">关于</a>
+      <a href="#education" data-i18n="nav.edu">教育</a>
+      <a href="#experience" data-i18n="nav.exp">经历</a>
+      <a href="#projects" data-i18n="nav.proj">项目</a>
+      <a href="#skills" data-i18n="nav.skills">技能</a>
+      <a href="#contact" data-i18n="nav.contact">联系</a>
+    </nav>
+    <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language">
+      <span class="lang-toggle__opt" data-lang="zh">中</span>
+      <span class="lang-toggle__sep">/</span>
+      <span class="lang-toggle__opt" data-lang="en">EN</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <p class="hero__eyebrow">
+        <span class="dot"></span>
+        <span id="hero-roles" class="hero__roles"></span>
+      </p>
+      <h1 class="hero__name" data-i18n="hero.name">王雨彤</h1>
+      <p class="hero__role" data-i18n="hero.role">香港大学金融硕士 · 浙江大学金融本科</p>
+      <p class="hero__pitch" data-i18n="hero.pitch">
+        用数据与代码驱动金融分析——经历覆盖券商行研、投行与金融科技，擅长用 Python / SQL / Stata 处理数据、构建分析框架，把复杂信息转化为清晰结论。
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#experience">
+          <span data-i18n="hero.cta1">查看我的经历</span>
+          <span class="btn__arrow">→</span>
+        </a>
+        <a class="btn btn--ghost" href="assets/王雨彤-简历.pdf" download>
+          <span data-i18n="hero.cta2">下载简历 PDF</span>
+        </a>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__value">3.94<span class="stat__unit">/4.3</span></div>
+          <div class="stat__label" data-i18n="stat1.label">本科 GPA</div>
+          <div class="stat__sub" data-i18n="stat1.sub">浙江大学</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">7.0</div>
+          <div class="stat__label" data-i18n="stat2.label">雅思 IELTS</div>
+          <div class="stat__sub" data-i18n="stat2.sub">可作为工作语言</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">HK$<span class="stat__num">46,000</span></div>
+          <div class="stat__label" data-i18n="stat3.label">入学奖学金</div>
+          <div class="stat__sub" data-i18n="stat3.sub">香港大学 MFin</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">3</div>
+          <div class="stat__label" data-i18n="stat4.label">实习经历</div>
+          <div class="stat__sub" data-i18n="stat4.sub">行研 · 投行 · 金融科技</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于 -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <span class="section__index">01</span>
+        <h2 class="section__title" data-i18n="about.title">关于我</h2>
+      </div>
+      <div class="about">
+        <div class="about__card glass">
+          <div class="about__avatar" aria-hidden="true">王</div>
+          <div class="about__meta">
+            <div class="about__name" data-i18n="hero.name">王雨彤</div>
+            <div class="about__loc" data-i18n="about.loc">杭州 · 香港</div>
+          </div>
+        </div>
+        <div class="about__text">
+          <p data-i18n="about.p1">我是王雨彤，香港大学金融学硕士，本科毕业于浙江大学金融学实验班。</p>
+          <p data-i18n="about.p2">我的经历横跨卖方行研、投资银行与金融科技产品：既能独立搭起「宏观—行业—企业」的研究框架，也能下沉到 IPO 底稿与系统测试的细节。习惯用 Python、SQL、Stata 把数据变成可执行的结论。</p>
+          <p data-i18n="about.p3">正在寻找金融方向（行研 / 投行 / 金融科技）的实习与全职机会，可尽快到岗。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 教育 -->
+    <section class="section" id="education">
+      <div class="section__head">
+        <span class="section__index">02</span>
+        <h2 class="section__title" data-i18n="edu.title">教育经历</h2>
+      </div>
+      <div class="timeline">
+        <article class="tl-item glass">
+          <div class="tl-item__dot"></div>
+          <div class="tl-item__period" data-i18n="edu.hku.period">2026.09 – 2027.06</div>
+          <h3 class="tl-item__org" data-i18n="edu.hku.name">香港大学</h3>
+          <div class="tl-item__role" data-i18n="edu.hku.degree">金融 · 硕士（MFin）</div>
+          <p class="tl-item__desc" data-i18n="edu.hku.desc">参加 2025 年香港大学菁英夏令营，获 MFin 录取与 46,000 港币入学奖学金。</p>
+        </article>
+
+        <article class="tl-item glass">
+          <div class="tl-item__dot"></div>
+          <div class="tl-item__period" data-i18n="edu.zju.period">2022.09 – 2026.06</div>
+          <h3 class="tl-item__org" data-i18n="edu.zju.name">浙江大学</h3>
+          <div class="tl-item__role" data-i18n="edu.zju.degree">金融学（实验班） · 本科 · GPA 3.94/4.3</div>
+          <p class="tl-item__desc" data-i18n="edu.zju.desc">获浙江大学三等奖学金、学业优秀标兵；主修统计学、计量经济学、投资学等核心课程。</p>
+          <ul class="tag-list">
+            <li data-i18n="edu.zju.c1">统计学</li>
+            <li data-i18n="edu.zju.c2">计量经济学</li>
+            <li data-i18n="edu.zju.c3">投资学</li>
+            <li data-i18n="edu.zju.c4">Python</li>
+            <li data-i18n="edu.zju.c5">微观/宏观经济学</li>
+            <li data-i18n="edu.zju.c6">会计学</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 实习经历 -->
+    <section class="section" id="experience">
+      <div class="section__head">
+        <span class="section__index">03</span>
+        <h2 class="section__title" data-i18n="exp.title">实习经历</h2>
+      </div>
+      <div class="cards">
+        <article class="card glass">
+          <div class="card__top">
+            <h3 class="card__org" data-i18n="exp.tongyu.org">上海同余信息科技</h3>
+            <span class="card__period" data-i18n="exp.tongyu.period">2026.03 – 2026.06</span>
+          </div>
+          <div class="card__role" data-i18n="exp.tongyu.role">金融产品实习生</div>
+          <ul class="card__bullets">
+            <li data-i18n="exp.tongyu.b1">负责核心金融平台 BCT 系统新版本功能测试，跟踪缺陷并输出版本测试报告，保障系统平稳迭代上线。</li>
+            <li data-i18n="exp.tongyu.b2">深度参与自研 BCT AI 上线项目，多维度测评 AI 对话效果，定位模型幻觉与专业回答偏差，输出迭代优化方案。</li>
+            <li data-i18n="exp.tongyu.b3">协助搭建 AI 知识库 wiki 体系，标准化金融业务知识与高频问答素材。</li>
+          </ul>
+          <ul class="tag-list">
+            <li data-i18n="exp.tongyu.t1">金融科技</li>
+            <li data-i18n="exp.tongyu.t2">功能测试</li>
+            <li data-i18n="exp.tongyu.t3">AI 评测</li>
+            <li data-i18n="exp.tongyu.t4">知识库</li>
+          </ul>
+        </article>
+
+        <article class="card glass">
+          <div class="card__top">
+            <h3 class="card__org" data-i18n="exp.cicc.org">中金公司</h3>
+            <span class="card__period" data-i18n="exp.cicc.period">2025.09 – 2025.12</span>
+          </div>
+          <div class="card__role" data-i18n="exp.cicc.role">投行部实习生</div>
+          <ul class="card__bullets">
+            <li data-i18n="exp.cicc.b1">负责 IPO 项目专项底稿的整理、更新与归档，建立分类清单与校验机制，确保材料完整性与可追溯性。</li>
+            <li data-i18n="exp.cicc.b2">驻场协调企业财务、法务与中介机构，完成多轮资料收集与核验。</li>
+            <li data-i18n="exp.cicc.b3">处理 100+ 份往来函证的系统归档与流程跟进，实现零差错交付。</li>
+          </ul>
+          <ul class="tag-list">
+            <li data-i18n="exp.cicc.t1">IPO</li>
+            <li data-i18n="exp.cicc.t2">尽职调查</li>
+            <li data-i18n="exp.cicc.t3">底稿管理</li>
+          </ul>
+        </article>
+
+        <article class="card glass">
+          <div class="card__top">
+            <h3 class="card__org" data-i18n="exp.zs.org">浙商证券研究所 & 东吴证券</h3>
+            <span class="card__period" data-i18n="exp.zs.period">2024.07 – 2024.10 / 2025.07 – 2025.10</span>
+          </div>
+          <div class="card__role" data-i18n="exp.zs.role">行研实习生</div>
+          <ul class="card__bullets">
+            <li data-i18n="exp.zs.b1">独立完成行业及公司调研，建立「宏观—行业—企业」分析框架，输出结构化调研报告。</li>
+            <li data-i18n="exp.zs.b2">制作路演 PPT 10+ 份，将复杂信息转化为逻辑清晰的可视化内容。</li>
+            <li data-i18n="exp.zs.b3">整理 30+ 场公司会议纪要，每月维护行业数据库并更新估值模型模板。</li>
+          </ul>
+          <ul class="tag-list">
+            <li data-i18n="exp.zs.t1">行业研究</li>
+            <li data-i18n="exp.zs.t2">公司调研</li>
+            <li data-i18n="exp.zs.t3">估值建模</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 项目 -->
+    <section class="section" id="projects">
+      <div class="section__head">
+        <span class="section__index">04</span>
+        <h2 class="section__title" data-i18n="proj.section">研究项目</h2>
+      </div>
+      <article class="project glass">
+        <div class="project__main">
+          <div class="project__badge" data-i18n="proj.badge">国家级 SRTP 创新项目</div>
+          <h3 class="project__title" data-i18n="proj.title">财务共享对 A 股上市公司风险承担能力的影响研究</h3>
+          <div class="project__meta" data-i18n="proj.meta">浙江大学管理学院 · 2012–2021 年样本 · 2024.04 – 2025.05</div>
+          <ul class="card__bullets">
+            <li data-i18n="proj.b1">将研究目标拆解为「指标定义 — 数据来源 — 变量构建 — 模型验证」四个模块。</li>
+            <li data-i18n="proj.b2">用 Python 完成 3000+ 家上市公司数据采集与清洗，构建结构化数据库。</li>
+            <li data-i18n="proj.b3">用 Stata 完成异常值处理与变量标准化，输出阶段性报告与论文终稿。</li>
+          </ul>
+          <ul class="tag-list">
+            <li data-i18n="proj.t1">Python</li>
+            <li data-i18n="proj.t2">Stata</li>
+            <li data-i18n="proj.t3">实证研究</li>
+            <li data-i18n="proj.t4">数据清洗</li>
+          </ul>
+        </div>
+        <div class="project__side">
+          <div class="pipeline" aria-hidden="true">
+            <div class="pipeline__step"><span class="pipeline__num">01</span><span data-i18n="proj.s1">指标定义</span></div>
+            <div class="pipeline__step"><span class="pipeline__num">02</span><span data-i18n="proj.s2">数据来源</span></div>
+            <div class="pipeline__step"><span class="pipeline__num">03</span><span data-i18n="proj.s3">变量构建</span></div>
+            <div class="pipeline__step"><span class="pipeline__num">04</span><span data-i18n="proj.s4">模型验证</span></div>
+          </div>
+          <div class="project__stat">
+            <div class="project__stat-value">3000+</div>
+            <div class="project__stat-label" data-i18n="proj.stat1">上市公司样本</div>
+          </div>
+          <div class="project__stat">
+            <div class="project__stat-value">2012–2021</div>
+            <div class="project__stat-label" data-i18n="proj.stat2">样本区间</div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 校园经历 -->
+    <section class="section" id="campus">
+      <div class="section__head">
+        <span class="section__index">05</span>
+        <h2 class="section__title" data-i18n="campus.title">校园经历</h2>
+      </div>
+      <div class="cards cards--2">
+        <article class="card glass">
+          <div class="card__top">
+            <h3 class="card__org" data-i18n="campus.c1.org">浙大丹阳青溪学园分团委</h3>
+            <span class="card__period" data-i18n="campus.c1.period">2022.09 – 2023.06</span>
+          </div>
+          <div class="card__role" data-i18n="campus.c1.role">综合评价与素质教育发展中心</div>
+          <ul class="card__bullets">
+            <li data-i18n="campus.c1.b1">协助分团委日常管理，累计审核学生综素加分文件 100 余份。</li>
+            <li data-i18n="campus.c1.b2">策划每周例会后的团建游戏 10 余次，团结部门同学。</li>
+          </ul>
+        </article>
+        <article class="card glass">
+          <div class="card__top">
+            <h3 class="card__org" data-i18n="campus.c2.org">浙江大学心系西部协会</h3>
+            <span class="card__period" data-i18n="campus.c2.period">2022.10 – 2023.09</span>
+          </div>
+          <div class="card__role" data-i18n="campus.c2.role">人事部工作人员</div>
+          <ul class="card__bullets">
+            <li data-i18n="campus.c2.b1">联络支教学校，为支教活动编写策划 10 余次，协调校方与志愿者需求。</li>
+            <li data-i18n="campus.c2.b2">统筹活动预算，处理报销金额万余元。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 技能 -->
+    <section class="section" id="skills">
+      <div class="section__head">
+        <span class="section__index">06</span>
+        <h2 class="section__title" data-i18n="skills.title">技能</h2>
+      </div>
+      <div class="skills">
+        <div class="skills__group glass">
+          <h3 class="skills__sub" data-i18n="skills.tech.title">数据与技术</h3>
+          <div class="skill">
+            <div class="skill__row"><span class="skill__name">Python</span><span class="skill__val">85%</span></div>
+            <div class="skill__bar"><div class="skill__fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__row"><span class="skill__name">SQL</span><span class="skill__val">85%</span></div>
+            <div class="skill__bar"><div class="skill__fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__row"><span class="skill__name">Stata</span><span class="skill__val">80%</span></div>
+            <div class="skill__bar"><div class="skill__fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__row"><span class="skill__name" data-i18n="skills.tech.office">Excel / PowerPoint / Word</span><span class="skill__val">90%</span></div>
+            <div class="skill__bar"><div class="skill__fill" style="width:90%"></div></div>
+          </div>
+        </div>
+        <div class="skills__group glass">
+          <h3 class="skills__sub" data-i18n="skills.lang.title">语言</h3>
+          <div class="skill">
+            <div class="skill__row"><span class="skill__name" data-i18n="skills.lang.zh">中文（母语）</span><span class="skill__val">100%</span></div>
+            <div class="skill__bar"><div class="skill__fill" style="width:100%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__row"><span class="skill__name" data-i18n="skills.lang.en">英语（雅思 7.0 · 工作语言）</span><span class="skill__val">85%</span></div>
+            <div class="skill__bar"><div class="skill__fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__row"><span class="skill__name" data-i18n="skills.lang.canto">粤语（基础沟通）</span><span class="skill__val">40%</span></div>
+            <div class="skill__bar"><div class="skill__fill" style="width:40%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section" id="contact">
+      <div class="section__head">
+        <span class="section__index">07</span>
+        <h2 class="section__title" data-i18n="contact.title">联系我</h2>
+      </div>
+      <div class="contact glass">
+        <p class="contact__lead" data-i18n="contact.lead">对金融方向的实习 / 全职机会持开放态度，欢迎联系。</p>
+        <div class="contact__grid">
+          <a class="contact__item" href="mailto:yutong_wang0719@qq.com">
+            <span class="contact__label" data-i18n="contact.email">邮箱</span>
+            <span class="contact__value">yutong_wang0719@qq.com</span>
+          </a>
+          <a class="contact__item" href="tel:+8613339629545">
+            <span class="contact__label" data-i18n="contact.phone">电话</span>
+            <span class="contact__value">+86 133 3962 9545</span>
+          </a>
+          <div class="contact__item">
+            <span class="contact__label" data-i18n="contact.loc">地点</span>
+            <span class="contact__value" data-i18n="contact.locv">杭州 · 香港</span>
+          </div>
+          <div class="contact__item">
+            <span class="contact__label" data-i18n="contact.avail">到岗</span>
+            <span class="contact__value" data-i18n="contact.availv">可尽快到岗 · 可实习 6 个月</span>
+          </div>
+        </div>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:yutong_wang0719@qq.com" data-i18n="contact.mailcta">发邮件联系</a>
+          <a class="btn btn--ghost" href="assets/Wang-Yutong-Resume.pdf" download data-i18n="contact.resumeen">英文简历 PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 <span data-i18n="hero.name">王雨彤</span> · <span data-i18n="footer.built">Built with vibe coding</span></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
